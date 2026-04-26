@@ -1,0 +1,158 @@
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.24,3,1,64,"[3, 5, 5, 5, 4]",1,1.9556071395714183,0,1e-05,normal_kan1.9556071395714183
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.01,3,200,64,"[3, 5, 5, 5, 4]",200,1.8222828164161216,0,1e-05,normal_kan1.8222828164161216
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.01,3,200,64,"[3, 5, 5, 5, 4]",200,1.6466306601422902,0,1e-05,normal_kan1.6466306601422902
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,3,200,64,"[3, 5, 5, 5, 4]",200,0.4525052334551629,0,0,normal_kan0.4525052334551629
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.25,3,200,64,"[3, 5, 5, 5, 4]",200,0.6867689423252434,0,0,normal_kan0.6867689423252434
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.25,3,200,32,"[3, 5, 5, 5, 4]",200,0.4226494502223459,0,0,normal_kan0.4226494502223459
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,3,200,64,"[3, 5, 5, 5, 4]",200,0.43332529202804193,0,0,normal_kan0.43332529202804193
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,3,200,64,"[3, 5, 5, 5, 4]",200,0.04962027579192349,0,0,normal_kan0.04962027579192349
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.25,3,200,72,"[3, 5, 5, 5, 4]",200,0.05537126003735344,0,1e-05,normal_kan0.05537126003735344
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.25,3,200,72,"[3, 5, 5, 5, 5]",200,0.05321687248992751,0,1e-05,normal_kan0.05321687248992751
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.25,3,200,72,"[3, 5, 5, 5, 5]",200,0.0001681322548900719,0,1e-05,PCKAN0.0001681322548900719
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.25,3,200,72,"[3, 5, 5, 5, 5]",200,0.0001961124019493046,0,1e-05,PCKAN0.0001961124019493046
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.25,3,200,72,"[3, 5, 5, 5, 5]",200,0.00017028213329533726,0,1e-05,PCKAN0.00017028213329533726
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,3,200,72,"[3, 5, 5, 5, 5]",200,0.0001677890251087248,0,1e-05,PCKAN0.0001677890251087248
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,3,200,72,"[3, 5, 5, 5, 5]",200,0.00017504163937849033,0,1e-05,PCKAN0.00017504163937849033
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.24,3,200,72,"[3, 5, 5, 5, 5]",200,0.00017257504805456847,0,1e-05,PCKAN0.00017257504805456847
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.25,3,200,64,"[3, 5, 5, 5, 5]",200,0.0001841300108935684,0,1e-05,PCKAN0.0001841300108935684
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.25,3,200,72,"[3, 5, 5, 5, 5]",200,0.00016929340199567378,0,1e-05,PCKAN0.00016929340199567378
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.25,3,200,72,"[3, 5, 5, 5, 5]",200,0.00037148947012610734,0,1e-05,PCKAN0.00037148947012610734
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.25,3,200,72,"[3, 5, 5, 5, 5]",200,0.0003470164374448359,0,1e-05,PCKAN0.0003470164374448359
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,3,200,72,"[3, 5, 5, 5, 5]",200,0.0003743364359252155,0,1e-05,PCKAN0.0003743364359252155
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,3,200,144,"[3, 5, 5, 5, 5]",200,0.00032055925112217665,0,1e-05,PCKAN0.00032055925112217665
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,3,200,144,"[3, 5, 5, 5, 5]",200,0.00017715095600578934,0,1e-05,PCKAN0.00017715095600578934
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.1,2,200,96,"[3, 5, 5, 5, 5]",200,0.00526891415938735,0.2,5e-06,PCKAN0.00526891415938735
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,4,500,192,"[4, 4, 4, 4, 4]",500,"tensor(0.0103, device='cuda:0')",0.3,5e-05,PCKAN_best_19_0.010316
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,4,500,192,"[4, 4, 4, 4, 4]",500,"tensor(0.0093, device='cuda:0')",0.3,5e-05,PCKAN_best_20_0.009279
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,4,500,192,"[4, 4, 4, 4, 4]",500,"tensor(0.0192, device='cuda:0')",0.3,5e-05,PCKAN_best_22_0.019195
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,4,150,192,"[4, 4, 4, 4, 4]",150,"tensor(0.0097, device='cuda:0')",0.3,5e-05,PCKAN_best_18_0.009720
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,4,150,192,"[4, 4, 4, 4, 4]",150,"tensor(0.0097, device='cuda:0')",0.3,5e-05,PCKAN_best_15_0.009716
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.2,4,150,192,"[4, 4, 4, 4, 4]",150,"tensor(0.0113, device='cuda:0')",0.3,5e-05,PCKAN_best_19_0.011277
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.05,2,200,64,"[3, 5, 5, 5, 5]",200,"tensor(0.0004, device='cuda:0')",0.0,0.0,PCKAN_best_50_0.000432
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.01,2,200,64,"[3, 5, 5, 5, 5]",200,"tensor(0.0012, device='cuda:0')",0.0,0.0,PCKAN_best_63_0.001236
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.01,2,200,64,"[3, 5, 5, 5, 5]",200,"tensor(0.0012, device='cuda:0')",0.0,0.0,PCKAN_best_61_0.001199
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.01,3,200,144,"[3, 5, 5, 5, 5]",200,"tensor(0.0009, device='cuda:0')",0.1,1e-06,PCKAN_best_47_0.000886
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.05,2,200,64,"[3, 3, 3, 3, 3]",200,"tensor(0.0003, device='cuda:0')",0.0,0.0,PCKAN_best_119_0.000259
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.05,2,200,64,"[5, 5, 5, 5, 5]",200,"tensor(0.0004, device='cuda:0')",0.0,0.0,PCKAN_best_73_0.000382
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.05,2,200,64,"[3, 5, 5, 5, 5]",200,0.0003798587713390589,0.0,0.0,PCKAN_final_20260425_230946
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 5, 5, 5]",200,0.19886814057826996,0.0,0.0,PCKAN_final_20260425_232713
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 3, 3, 3, 3]",200,0.14410142600536346,0.0,0.0,PCKAN_final_20260425_234419
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[5, 5, 5, 5, 5]",200,0.18866750597953796,0.0,0.0,PCKAN_final_20260425_235905
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 7, 5, 3]",200,0.09437190741300583,0.0,0.0,PCKAN_final_20260426_001622
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[4, 4, 4, 4, 4]",200,0.11002283543348312,0.0,0.0,PCKAN_final_20260426_003328
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 5, 5, 5]",200,0.1501198261976242,0.0,1e-06,PCKAN_final_20260426_004940
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 3, 3, 3, 3]",200,0.08242955803871155,0.0,1e-06,PCKAN_final_20260426_010649
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[5, 5, 5, 5, 5]",200,0.12242662906646729,0.0,1e-06,PCKAN_final_20260426_012137
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 7, 5, 3]",200,0.1966891884803772,0.0,1e-06,PCKAN_final_20260426_013909
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[4, 4, 4, 4, 4]",200,0.2463805377483368,0.0,1e-06,PCKAN_final_20260426_015615
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 5, 5, 5]",200,0.1420435905456543,0.0,5e-06,PCKAN_final_20260426_021227
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 3, 3, 3, 3]",200,0.10287399590015411,0.0,5e-06,PCKAN_final_20260426_022940
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[5, 5, 5, 5, 5]",200,0.16360116004943848,0.0,5e-06,PCKAN_final_20260426_024436
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 7, 5, 3]",200,0.15833769738674164,0.0,5e-06,PCKAN_final_20260426_030155
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[4, 4, 4, 4, 4]",200,0.10848533362150192,0.0,5e-06,PCKAN_final_20260426_031904
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 5, 5, 5]",200,0.21027499437332153,0.1,0.0,PCKAN_final_20260426_033516
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 3, 3, 3, 3]",200,0.1519591063261032,0.1,0.0,PCKAN_final_20260426_035248
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[5, 5, 5, 5, 5]",200,0.22790074348449707,0.1,0.0,PCKAN_final_20260426_040804
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 7, 5, 3]",200,0.16302773356437683,0.1,0.0,PCKAN_final_20260426_042552
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[4, 4, 4, 4, 4]",200,0.21277610957622528,0.1,0.0,PCKAN_final_20260426_044334
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 5, 5, 5]",200,0.11546704918146133,0.1,1e-06,PCKAN_final_20260426_050001
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 3, 3, 3, 3]",200,0.09941248595714569,0.1,1e-06,PCKAN_final_20260426_051747
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[5, 5, 5, 5, 5]",200,0.26050782203674316,0.1,1e-06,PCKAN_final_20260426_053310
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 7, 5, 3]",200,0.09531886130571365,0.1,1e-06,PCKAN_final_20260426_055108
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[4, 4, 4, 4, 4]",200,0.18854506313800812,0.1,1e-06,PCKAN_final_20260426_060846
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 5, 5, 5]",200,0.1290319710969925,0.1,5e-06,PCKAN_final_20260426_062527
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 3, 3, 3, 3]",200,0.4212738275527954,0.1,5e-06,PCKAN_final_20260426_064256
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[5, 5, 5, 5, 5]",200,0.21403846144676208,0.1,5e-06,PCKAN_final_20260426_065807
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 7, 5, 3]",200,0.23739802837371826,0.1,5e-06,PCKAN_final_20260426_071604
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[4, 4, 4, 4, 4]",200,0.16523782908916473,0.1,5e-06,PCKAN_final_20260426_073337
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 5, 5, 5]",200,0.2338329702615738,0.2,0.0,PCKAN_final_20260426_075013
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 3, 3, 3, 3]",200,0.1581144481897354,0.2,0.0,PCKAN_final_20260426_080747
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[5, 5, 5, 5, 5]",200,0.22951720654964447,0.2,0.0,PCKAN_final_20260426_082308
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 7, 5, 3]",200,0.16148461401462555,0.2,0.0,PCKAN_final_20260426_084058
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[4, 4, 4, 4, 4]",200,0.3129452168941498,0.2,0.0,PCKAN_final_20260426_085839
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 5, 5, 5]",200,0.14165548980236053,0.2,1e-06,PCKAN_final_20260426_091519
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 3, 3, 3, 3]",200,0.1163826584815979,0.2,1e-06,PCKAN_final_20260426_093304
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[5, 5, 5, 5, 5]",200,0.2452295869588852,0.2,1e-06,PCKAN_final_20260426_094823
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 7, 5, 3]",200,0.2192249298095703,0.2,1e-06,PCKAN_final_20260426_100614
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[4, 4, 4, 4, 4]",200,0.1522047072649002,0.2,1e-06,PCKAN_final_20260426_102400
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 5, 5, 5, 5]",200,0.2031051069498062,0.2,5e-06,PCKAN_final_20260426_104044
+Learning_Rate,Num_Layers,train_epochs,middle_dim,Degrees,Num_epochs,Loss,dropout_p,weight_decay,Net_Name
+0.001,2,200,64,"[3, 3, 3, 3, 3]",200,0.2971840500831604,0.2,5e-06,PCKAN_final_20260426_105828
